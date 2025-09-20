@@ -1,0 +1,46 @@
+{
+  "pdfs": [
+    {
+      "titulo": "ESMO Clinical Practice Guideline – Gastric Cancer (Annals of Oncology, 2022)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2901851-8/fulltext",
+      "detalle": "Guía clínica ESMO 2022 (acceso abierto). Vista web con opción de PDF.",
+      "local": ""
+    },
+    {
+      "titulo": "GLOBOCAN 2024 – Colombia (WHO/IARC) – Hoja país",
+      "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/170-colombia-fact-sheet.pdf",
+      "detalle": "PDF oficial OMS/IARC con cifras de cáncer Colombia 2024.",
+      "local": ""
+    },
+    {
+      "titulo": "Gastric cancer: epidemiology, prevention, classification, and treatment (Review, 2018)",
+      "url": "https://rcastoragev2.blob.core.windows.net/077e3cf0560ac99c12ac06d3babf61cc/PMC5808709.pdf",
+      "detalle": "Revisión completa (acceso abierto, PDF).",
+      "local": ""
+    },
+    {
+      "titulo": "Supervivencia en cáncer gástrico en Colombia (Colombia Médica, 2022)",
+      "url": "https://www.scielo.org.co/pdf/cm/v53n4/1657-9534-cm-53-04-e2025126.pdf",
+      "detalle": "Artículo open access – contexto nacional (PDF).",
+      "local": ""
+    }
+  ],
+  "videos": [
+    {
+      "titulo": "Upper GI Endoscopy – Nucleus Medical Media (didáctico)",
+      "youtubeId": "_qrbzpDA98g",
+      "descripcion": "Endoscopia digestiva alta: procedimiento y utilidad diagnóstica."
+    },
+    {
+      "titulo": "Anatomy & Physiology of the Stomach (Animation)",
+      "youtubeId": "GWARcInGAYs",
+      "descripcion": "Animación anatómica del estómago."
+    },
+    {
+      "titulo": "Endoscopic Screening & Surveillance for Gastric Cancer",
+      "youtubeId": "frKsWQMfcXo",
+      "descripcion": "Abordaje práctico de tamizaje y vigilancia endoscópica."
+    }
+  ],
+  "secciones": {}
+}

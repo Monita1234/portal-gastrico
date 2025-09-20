@@ -1,0 +1,605 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 5048 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 1) Tj ET
+BT /F1 11 Tf 54 692 Td (El cáncer gástrico \(CG\) se refiere a cualquier tumor maligno que surge de las células de alguna) Tj ET
+BT /F1 11 Tf 54 678 Td (de las capas del estómago \(Sociedad Española de Oncología Médica, 2022\) por consiguiente el CG) Tj ET
+BT /F1 11 Tf 54 664 Td (es un problema de salud pública. Cada año se producen más de un millón de nuevos casos en todo) Tj ET
+BT /F1 11 Tf 54 650 Td (el mundo, y unas 850.000 personas mueren por su causa. El CG es el quinto más frecuentemente) Tj ET
+BT /F1 11 Tf 54 636 Td (diagnosticado y la tercera causa de mortalidad por cáncer \(Oliveros wilches et al., 2022\).) Tj ET
+BT /F1 11 Tf 54 622 Td (Algunos factores de riesgo se presentan por la infección por Helicobacter pylori, antecedentes) Tj ET
+BT /F1 11 Tf 54 608 Td (familiares, hábitos alimenticios y tabaquismo \(León et al., 2023\). Sin embargo, uno de los) Tj ET
+BT /F1 11 Tf 54 594 Td (principales desafíos en su estudio y manejo de CG es el exceso de información disponible. Es) Tj ET
+BT /F1 11 Tf 54 580 Td (común encontrar una gran variedad de publicaciones redundantes y de baja calidad que se mezclan) Tj ET
+BT /F1 11 Tf 54 566 Td (con otras más relevantes y sólidas, lo que dificulta distinguir la información esencial entre) Tj ET
+BT /F1 11 Tf 54 552 Td (la abundancia de datos. \(Aja Quiroga, 2002\).) Tj ET
+BT /F1 11 Tf 54 538 Td () Tj ET
+BT /F1 11 Tf 54 524 Td (El cáncer gástrico es una de las principales causas de mortalidad en el mundo, con una alta) Tj ET
+BT /F1 11 Tf 54 510 Td (incidencia en países en desarrollo, donde la falta de acceso a información confiable y clara) Tj ET
+BT /F1 11 Tf 54 496 Td (limita las posibilidades de prevención y diagnóstico temprano. Según Esquerre-Fernández y) Tj ET
+BT /F1 11 Tf 54 482 Td (Pérez-Astonitas \(2007\), hasta un 70% de los casos son diagnosticados en etapas avanzadas, lo) Tj ET
+BT /F1 11 Tf 54 468 Td (que reduce las tasas de supervivencia a menos del 20% en un periodo de cinco años. Este) Tj ET
+BT /F1 11 Tf 54 454 Td (panorama se agrava en contextos donde la información sobre la enfermedad se encuentra dispersa) Tj ET
+BT /F1 11 Tf 54 440 Td (en múltiples fuentes y no está organizada de manera que sea fácilmente accesible tanto para los) Tj ET
+BT /F1 11 Tf 54 426 Td (estudiantes de salud en formación como para la población general.) Tj ET
+BT /F1 11 Tf 54 412 Td () Tj ET
+BT /F1 11 Tf 54 398 Td (Estudios previos han demostrado que los portales web son herramientas eficaces para superar las) Tj ET
+BT /F1 11 Tf 54 384 Td (barreras asociadas a la fragmentación de la información. Estas plataformas permiten centralizar) Tj ET
+BT /F1 11 Tf 54 370 Td (y organizar datos clave, presentándolos en formatos accesibles para diferentes públicos. Soto) Tj ET
+BT /F1 11 Tf 54 356 Td (Eras \(2021\), en su trabajo sobre el portal web de la Fundación Nuestra Señora del Cisne,) Tj ET
+BT /F1 11 Tf 54 342 Td (evidenció cómo la implementación de sistemas interactivos y módulos de seguridad puede) Tj ET
+BT /F1 11 Tf 54 328 Td (optimizar la accesibilidad y la gestión de información en entornos complejos. Por su parte,) Tj ET
+BT /F1 11 Tf 54 314 Td (Almeida Salazar \(2018\) reportó que un 85% de los estudiantes que utilizaron portales educativos) Tj ET
+BT /F1 11 Tf 54 300 Td (mejoraron su comprensión de temas complejos gracias a herramientas como simulaciones) Tj ET
+BT /F1 11 Tf 54 286 Td (interactivas y sistemas de búsqueda avanzada. Estos hallazgos destacan la importancia de) Tj ET
+BT /F1 11 Tf 54 272 Td (aplicar estrategias similares en el desarrollo de un portal web sobre el cáncer gástrico en la) Tj ET
+BT /F1 11 Tf 54 258 Td (Universidad Mariana.) Tj ET
+BT /F1 11 Tf 54 244 Td () Tj ET
+BT /F1 11 Tf 54 230 Td (El portal propuesto integraría recursos estáticos y dinámicos diseñados tanto para estudiantes) Tj ET
+BT /F1 11 Tf 54 216 Td (como para la comunidad general. Los recursos estáticos incluirían guías prácticas, artículos) Tj ET
+BT /F1 11 Tf 54 202 Td (educativos y materiales descargables que sirvan como base de consulta para los usuarios. Por) Tj ET
+BT /F1 11 Tf 54 188 Td (otro lado, los recursos dinámicos permitirían interacciones en tiempo real, como simulaciones) Tj ET
+BT /F1 11 Tf 54 174 Td (de casos clínicos, cuestionarios de autoevaluación y foros moderados para la discusión entre) Tj ET
+BT /F1 11 Tf 54 160 Td (expertos, estudiantes y la comunidad. La plataforma estaría diseñada para garantizar su) Tj ET
+BT /F1 11 Tf 54 146 Td (seguridad y accesibilidad mediante el uso de tecnologías modernas. Estas funcionalidades no) Tj ET
+BT /F1 11 Tf 54 132 Td (solo protegerían la información almacenada, sino que también garantizarían su disponibilidad en) Tj ET
+BT /F1 11 Tf 54 118 Td (cualquier momento.) Tj ET
+BT /F1 11 Tf 54 104 Td () Tj ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4973 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 2) Tj ET
+BT /F1 11 Tf 54 692 Td (Experiencias previas como la de Mata Ortega \(2020\) en la integración de portales educativos han) Tj ET
+BT /F1 11 Tf 54 678 Td (demostrado que el uso de simulaciones interactivas puede aumentar la retención de conocimientos) Tj ET
+BT /F1 11 Tf 54 664 Td (en un 40%. Este tipo de herramientas sería clave para los estudiantes de radiodiagnóstico,) Tj ET
+BT /F1 11 Tf 54 650 Td (quienes podrían practicar el análisis de imágenes y familiarizarse con casos clínicos) Tj ET
+BT /F1 11 Tf 54 636 Td (relacionados con el cáncer gástrico. Para la población general, el portal ofrecería contenido) Tj ET
+BT /F1 11 Tf 54 622 Td (adaptado a un lenguaje sencillo, incluyendo gráficos interactivos y guías prácticas sobre cómo) Tj ET
+BT /F1 11 Tf 54 608 Td (identificar los factores de riesgo y cuándo buscar atención médica. La combinación de estos) Tj ET
+BT /F1 11 Tf 54 594 Td (elementos convertiría al portal en un recurso integral que fortalezca la conexión entre la) Tj ET
+BT /F1 11 Tf 54 580 Td (formación profesional y las necesidades de la comunidad.) Tj ET
+BT /F1 11 Tf 54 566 Td () Tj ET
+BT /F1 11 Tf 54 552 Td (El portal web propuesto debe estar diseñado de manera que la información sea accesible para) Tj ET
+BT /F1 11 Tf 54 538 Td (diferentes públicos, desde estudiantes y profesionales de la salud hasta la comunidad en) Tj ET
+BT /F1 11 Tf 54 524 Td (general. Además, debe ofrecer recursos educativos actualizados y basados en evidencia) Tj ET
+BT /F1 11 Tf 54 510 Td (científica, lo que contribuiría a mejorar la comprensión de la enfermedad y sus implicaciones) Tj ET
+BT /F1 11 Tf 54 496 Td (en la salud pública \(Rojas R, 2010\). Además, el portal debe incluir herramientas interactivas,) Tj ET
+BT /F1 11 Tf 54 482 Td (como videos educativos, infografías y módulos de autoevaluación, que faciliten el aprendizaje y) Tj ET
+BT /F1 11 Tf 54 468 Td (permitan a los usuarios medir su comprensión sobre el tema. El acceso a recursos multimedia,) Tj ET
+BT /F1 11 Tf 54 454 Td (como casos clínicos y simulaciones interactivas, facilitaría una comprensión más profunda de la) Tj ET
+BT /F1 11 Tf 54 440 Td (enfermedad y promovería la aplicación de mejores prácticas en el ámbito clínico \(Arteaga y) Tj ET
+BT /F1 11 Tf 54 426 Td (Villota, 2023\). De esta manera, el portal también fomentaría una mayor interacción entre) Tj ET
+BT /F1 11 Tf 54 412 Td (estudiantes, docentes y profesionales de la salud, creando un espacio de aprendizaje) Tj ET
+BT /F1 11 Tf 54 398 Td (colaborativo que enriquecería el proceso formativo y mejoraría la calidad de la atención) Tj ET
+BT /F1 11 Tf 54 384 Td (sanitaria \(Vázquez-Isla et al., 2023\).) Tj ET
+BT /F1 11 Tf 54 370 Td () Tj ET
+BT /F1 11 Tf 54 356 Td (1.4.2.3 Seguridad y confidencialidad de los datos: Garantizar la seguridad y confidencialidad) Tj ET
+BT /F1 11 Tf 54 342 Td (de los datos sensibles de los pacientes es crucial en el momento del aprendizaje de los) Tj ET
+BT /F1 11 Tf 54 328 Td (estudiantes, docentes e investigadores. Cualquier brecha de seguridad podría plantear serias) Tj ET
+BT /F1 11 Tf 54 314 Td (preocupaciones éticas y legales.) Tj ET
+BT /F1 11 Tf 54 300 Td () Tj ET
+BT /F1 11 Tf 54 286 Td (Según \(Santellán Pinedo et al., 2021\) estudiaron los pilares fundamentales para la gestión de) Tj ET
+BT /F1 11 Tf 54 272 Td (la información y comunicación en hospitales públicos, los autores aplicaron de revisión) Tj ET
+BT /F1 11 Tf 54 258 Td (bibliográfica de diversos artículos científicos en español, inglés y portugués, tomando como) Tj ET
+BT /F1 11 Tf 54 244 Td (criterio la selección de estudios con antigüedad no mayor a cinco años; las cuales se) Tj ET
+BT /F1 11 Tf 54 230 Td (encuentran disponibles en la base de datos como Dialnet, SciELO, PubMed, ResearchGate y) Tj ET
+BT /F1 11 Tf 54 216 Td (Redalyc, este proceso consistió en realizar un análisis de coherencia y similitud de contenido,) Tj ET
+BT /F1 11 Tf 54 202 Td (logrando obtener como resultados que los 30 articulo estudiados identificaron cuatro ejes) Tj ET
+BT /F1 11 Tf 54 188 Td (principales, como son las herramientas de comunicación, estrategias de comunicación,) Tj ET
+BT /F1 11 Tf 54 174 Td (características de comunicación para mantener los registros seguros, por último y no menos) Tj ET
+BT /F1 11 Tf 54 160 Td (importante el eje denominado competencias digitales. En conclusión, la gestión de la) Tj ET
+BT /F1 11 Tf 54 146 Td (información y la comunicación presenta unas características básicas para el desarrollo de los) Tj ET
+BT /F1 11 Tf 54 132 Td (procedimientos hospitalarios, por lo que se caracterizan por ser útiles, fáciles, seguros y) Tj ET
+BT /F1 11 Tf 54 118 Td (fiables.) Tj ET
+BT /F1 11 Tf 54 104 Td () Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 5279 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 3) Tj ET
+BT /F1 11 Tf 54 692 Td (Por otro lado \(Ferreyra et al., 2012\) consolidaron y desarrollaron estrategias para el) Tj ET
+BT /F1 11 Tf 54 678 Td (fortalecimiento de la red de Redes Escolares de América Latina \(REDAL\), los autores aplicaron) Tj ET
+BT /F1 11 Tf 54 664 Td (rondas de pilotaje funcional sobre la elaboración de contenidos, encuesta de usabilidad) Tj ET
+BT /F1 11 Tf 54 650 Td (protocolos de pruebas sobre las capacidades operativas y condiciones de consistencia e) Tj ET
+BT /F1 11 Tf 54 636 Td (integridad funcional, rondas de pilotaje sobre las condiciones y rutinas de instalación y) Tj ET
+BT /F1 11 Tf 54 622 Td (administración, revisión de la documentación de instalación, mantenimiento y uso. Los) Tj ET
+BT /F1 11 Tf 54 608 Td (resultados obtenidos son una herramienta para la creación de portales fuera de línea que) Tj ET
+BT /F1 11 Tf 54 594 Td (facilitan el acceso a los recursos educativos de las TIC, se lograron mejoras en la) Tj ET
+BT /F1 11 Tf 54 580 Td (herramienta, en conclusión, el subproducto añadido al producto principal del proyecto centrado) Tj ET
+BT /F1 11 Tf 54 566 Td (en la realización de \(un esquema que permite el acceso a los recursos educativos proporcionados) Tj ET
+BT /F1 11 Tf 54 552 Td (por los portales RELPE y redes escolares para los usuarios sin conexión a Internet.) Tj ET
+BT /F1 11 Tf 54 538 Td () Tj ET
+BT /F1 11 Tf 54 524 Td (Finalmente,  \(Enrique Gamboa Graus et al., 2021\) diseñaron un procedimiento que pone el énfasis) Tj ET
+BT /F1 11 Tf 54 510 Td (en la gestión de información como Competencia de Dirección en Educación, que en su) Tj ET
+BT /F1 11 Tf 54 496 Td (instrumentación propicie el desarrollo del proceso de dirección educacional en Las Tunas, los) Tj ET
+BT /F1 11 Tf 54 482 Td (autores aplicaron varias técnicas e instrumentos como cuestionarios, encuestas, entrevistas,) Tj ET
+BT /F1 11 Tf 54 468 Td (observación, reuniones formales e informales, cronogramas, completamiento de frases y estudios) Tj ET
+BT /F1 11 Tf 54 454 Td (de los productos del proceso pedagógico. Como resultado se obtuvo un aumento significativo de) Tj ET
+BT /F1 11 Tf 54 440 Td (la precisión en la toma de las decisiones, que se produce debido a la ampliación de la base de) Tj ET
+BT /F1 11 Tf 54 426 Td (datos de información para el análisis y las conclusiones. Igualmente, es la oportunidad de) Tj ET
+BT /F1 11 Tf 54 412 Td (viabilidad que brinda una labor de el análisis y el razonamiento en profundidad. En conclusión,) Tj ET
+BT /F1 11 Tf 54 398 Td (cabe resaltar que la investigación ha demostrado la necesidad de fortalecer las competencias de) Tj ET
+BT /F1 11 Tf 54 384 Td (los directivos en la gestión de la información para mejorar la toma de decisiones, la eficacia) Tj ET
+BT /F1 11 Tf 54 370 Td (organizacional y la calidad educativa.) Tj ET
+BT /F1 11 Tf 54 356 Td () Tj ET
+BT /F1 11 Tf 54 342 Td (En la investigación realizada por \(GALVIS PARDO, 2020\) Implementaron una página web para apoyar) Tj ET
+BT /F1 11 Tf 54 328 Td (la gestión ciudadana en la personería del municipio de Molagavita Santander. Los autores usaron) Tj ET
+BT /F1 11 Tf 54 314 Td (la metodología de cascada donde en cada fase \(requisitos, diseño, implementación, pruebas,) Tj ET
+BT /F1 11 Tf 54 300 Td (despliegue y mantenimiento\). Para determinar las necesidades que debían satisfacerse con el) Tj ET
+BT /F1 11 Tf 54 286 Td (desarrollo del programa informático, se utilizaron técnicas de observación y análisis de la) Tj ET
+BT /F1 11 Tf 54 272 Td (documentación. Como resultado, se desarrolló un sitio web para la Personeria Municipal de) Tj ET
+BT /F1 11 Tf 54 258 Td (Molagavita que cuenta con información institucional y se actualiza periódicamente para) Tj ET
+BT /F1 11 Tf 54 244 Td (facilitar la comunicación con los ciudadanos que solicitan sus servicios. Esto ha permitido el) Tj ET
+BT /F1 11 Tf 54 230 Td (seguimiento en línea de los procesos judiciales y sentencias correspondientes a esta entidad, y) Tj ET
+BT /F1 11 Tf 54 216 Td (también se brindó apoyo y capacitación a los usuarios internos y externos de la oficina. En) Tj ET
+BT /F1 11 Tf 54 202 Td (conclusión, es esencial continuar con la administración del sitio web, que ayudará a mejorar el) Tj ET
+BT /F1 11 Tf 54 188 Td (rendimiento de la oficina y a mejorar la comunicación con los ciudadanos del municipio.) Tj ET
+BT /F1 11 Tf 54 174 Td () Tj ET
+BT /F1 11 Tf 54 160 Td (Por otro lado \(Artunduaga Mesa, 2020\) Implemento un portal web de empleados para administración) Tj ET
+BT /F1 11 Tf 54 146 Td (y control de la información del personal de la Empresa de Energía de Pereira. Donde se realizó) Tj ET
+BT /F1 11 Tf 54 132 Td (la implementación del portal web a partir de la metodología Scrum \(marco ágil que promueve la) Tj ET
+BT /F1 11 Tf 54 118 Td (colaboración y la entrega en el desarrollo de proyectos\). Esta metodología ágil se desarrolló) Tj ET
+BT /F1 11 Tf 54 104 Td (por su eficacia en la entrega de avances a través de ciclos denominados Sprint. Las entregas se) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 5205 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 4) Tj ET
+BT /F1 11 Tf 54 692 Td (realizan a corto plazo y se efectúan de acuerdo con el calendario implantado. Al final de cada) Tj ET
+BT /F1 11 Tf 54 678 Td (ciclo, se recoge la documentación respectiva y se evalúa la eficacia de la entrega del Sprint.) Tj ET
+BT /F1 11 Tf 54 664 Td (Por lo tanto, el resultado del uso del método Scrum fue importante para utilizar buenas) Tj ET
+BT /F1 11 Tf 54 650 Td (prácticas de programación mediante la combinación de todos los Sprints sugeridos. Esto demostró) Tj ET
+BT /F1 11 Tf 54 636 Td (que el equipo estaba dedicado y comprometido a terminar el análisis, diseño y desarrollo del) Tj ET
+BT /F1 11 Tf 54 622 Td (portal para empleados de la Empresa de Energía de Pereira. Es claro que la metodología Scrum) Tj ET
+BT /F1 11 Tf 54 608 Td (fue exitosa en todas las fases del sistema web para empleados y que se cumplieron todos los) Tj ET
+BT /F1 11 Tf 54 594 Td (requisitos establecidos por la Subgerencia de Desarrollo Humano y Organizacional. En) Tj ET
+BT /F1 11 Tf 54 580 Td (conclusión, en este proyecto, se realizó el análisis, diseño y desarrollo de un portal web que) Tj ET
+BT /F1 11 Tf 54 566 Td (permite a cada empleado gestionar su información, así como los módulos de carné y evaluación) Tj ET
+BT /F1 11 Tf 54 552 Td (del desempeño. De esta manera, se pusieron en práctica los conocimientos adquiridos a lo largo) Tj ET
+BT /F1 11 Tf 54 538 Td (de la carrera para cumplir con los objetivos planteados al inicio del proyecto.) Tj ET
+BT /F1 11 Tf 54 524 Td () Tj ET
+BT /F1 11 Tf 54 510 Td (Según el proyecto de investigación de \(Goyeneche & Tunjuelo, 2022\) en la Universidad) Tj ET
+BT /F1 11 Tf 54 496 Td (Cooperativa de Colombia tuvo como objetivo desarrollar un portal web y un aplicativo web para) Tj ET
+BT /F1 11 Tf 54 482 Td (modernizar el autodiagnóstico empresarial, facilitando a las empresas la evaluación de su) Tj ET
+BT /F1 11 Tf 54 468 Td (desempeño y la identificación de áreas de mejora. Para lograr este objetivo, se utilizó la) Tj ET
+BT /F1 11 Tf 54 454 Td (metodología Scrum, una metodología ágil que promueve la colaboración del equipo y la) Tj ET
+BT /F1 11 Tf 54 440 Td (estructuración de tareas en Sprints, permitiendo una gestión eficiente del proyecto y una) Tj ET
+BT /F1 11 Tf 54 426 Td (rápida adaptación a los cambios. Los resultados del proyecto incluyeron la creación de una) Tj ET
+BT /F1 11 Tf 54 412 Td (página web y un aplicativo funcionales, con interfaces amigables y cálculos precisos que) Tj ET
+BT /F1 11 Tf 54 398 Td (permiten a las empresas realizar autodiagnósticos de manera efectiva. En conclusión, el) Tj ET
+BT /F1 11 Tf 54 384 Td (proyecto demostró la importancia de gestionar adecuadamente el ciclo de desarrollo de software) Tj ET
+BT /F1 11 Tf 54 370 Td (y la flexibilidad para futuras mejoras, proporcionando una herramienta digital eficiente para) Tj ET
+BT /F1 11 Tf 54 356 Td (el autodiagnóstico empresarial. Además, se destacó la relevancia de la metodología Scrum en la) Tj ET
+BT /F1 11 Tf 54 342 Td (gestión de proyectos tecnológicos, subrayando su capacidad para mejorar la eficiencia y la) Tj ET
+BT /F1 11 Tf 54 328 Td (calidad del producto final.) Tj ET
+BT /F1 11 Tf 54 314 Td () Tj ET
+BT /F1 11 Tf 54 300 Td (Continuando con \(Ríos Ceballos, 2016\) implemento una plataforma web/móvil que mejore la gestión) Tj ET
+BT /F1 11 Tf 54 286 Td (y mantenga en línea la información de los procesos fundamentales manejados en el Encuentro) Tj ET
+BT /F1 11 Tf 54 272 Td (Juvenil Pereira. En este proyecto, los datos se recogieron principalmente a través de) Tj ET
+BT /F1 11 Tf 54 258 Td (formularios en línea donde se ingresan datos personales de los aspirantes, familiares,) Tj ET
+BT /F1 11 Tf 54 244 Td (intereses, y requerimientos especiales. El formulario principal incluye módulos para gestionar) Tj ET
+BT /F1 11 Tf 54 230 Td (estos datos de manera eficiente, con tablas relacionadas en una base de datos que almacena) Tj ET
+BT /F1 11 Tf 54 216 Td (información clave sobre los participantes. Como resultado al tener la información sistematizada) Tj ET
+BT /F1 11 Tf 54 202 Td (se facilitó la administración de esta y se aumentó la agilidad en el proceso de registro de) Tj ET
+BT /F1 11 Tf 54 188 Td (usuarios e inscripción. En conclusión, este proyecto permitió aumentar la agilidad en el) Tj ET
+BT /F1 11 Tf 54 174 Td (registro de usuarios y la administración de información en el Encuentro Juvenil, mejorando la) Tj ET
+BT /F1 11 Tf 54 160 Td (participación en actividades gracias a una gestión más ordenada.) Tj ET
+BT /F1 11 Tf 54 146 Td () Tj ET
+BT /F1 11 Tf 54 132 Td (Según \(Achípiz & Vallejo, 2009\) diseñaron e implementaron un portal web para la administración) Tj ET
+BT /F1 11 Tf 54 118 Td (y gestión de la información de la Institución Educativa Municipal Técnica Industrial ITSIM. En) Tj ET
+BT /F1 11 Tf 54 104 Td (este proyecto se emplearon métodos de análisis y recolección de información de docentes y) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 5364 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 5) Tj ET
+BT /F1 11 Tf 54 692 Td (directivos de la institución educativa. Estos actores determinaron el tipo de información que) Tj ET
+BT /F1 11 Tf 54 678 Td (se debía publicar, incluyendo noticias, eventos, cronogramas y datos institucionales. Además,) Tj ET
+BT /F1 11 Tf 54 664 Td (se establecieron roles para los usuarios del portal \(administradores, docentes, estudiantes,) Tj ET
+BT /F1 11 Tf 54 650 Td (egresados, etc.\) y se definieron módulos del sistema según las funciones de cada uno. Como) Tj ET
+BT /F1 11 Tf 54 636 Td (resultado mejoró la comunicación y gestión de información en la institución, facilitó la) Tj ET
+BT /F1 11 Tf 54 622 Td (divulgación de servicios y permitió mayor participación de la comunidad educativa. Además, el) Tj ET
+BT /F1 11 Tf 54 608 Td (sistema es escalable, pudiendo ser utilizado por otras instituciones. En conclusión, el sitio) Tj ET
+BT /F1 11 Tf 54 594 Td (web explica lo que ocurre en la Institución Educativa Técnico Industrial y cómo puede ser) Tj ET
+BT /F1 11 Tf 54 580 Td (utilizado por otras escuelas. Esto ayuda a la escuela a comunicarse con la comunidad.) Tj ET
+BT /F1 11 Tf 54 566 Td () Tj ET
+BT /F1 11 Tf 54 552 Td (Por otro lado, \(Leytón, 2010\) diseñó e implementó un sitio web para fortalecer la comunicación) Tj ET
+BT /F1 11 Tf 54 538 Td (e información con la comunidad de la Institución Educativa “San Luis Gonzaga” Municipio de) Tj ET
+BT /F1 11 Tf 54 524 Td (Túquerres, Departamento de Nariño, utilizando la herramienta SITEBUILDER. Para la recolección) Tj ET
+BT /F1 11 Tf 54 510 Td (de información Se aplicaron 100 encuestas a estudiantes, padres, docentes, personal) Tj ET
+BT /F1 11 Tf 54 496 Td (administrativo y miembros del sector productivo para conocer sus opiniones y necesidades sobre) Tj ET
+BT /F1 11 Tf 54 482 Td (la creación del sitio web; se emplearon salas de informática con computadores conectados a) Tj ET
+BT /F1 11 Tf 54 468 Td (internet para el desarrollo y pruebas del sitio, y un equipo técnico encargado del) Tj ET
+BT /F1 11 Tf 54 454 Td (mantenimiento del portal. Como resultado el portal web de la Institución Educativa San Luis) Tj ET
+BT /F1 11 Tf 54 440 Td (Gonzaga mejoró significativamente la comunicación entre la institución y la comunidad) Tj ET
+BT /F1 11 Tf 54 426 Td (educativa, facilitando el acceso a información actualizada como calendarios, horarios y) Tj ET
+BT /F1 11 Tf 54 412 Td (noticias. Este proyecto también mejoró la presencia digital de la institución, incrementando su) Tj ET
+BT /F1 11 Tf 54 398 Td (visibilidad y aceptación, tal como lo demostraron las encuestas que reflejaron una alta) Tj ET
+BT /F1 11 Tf 54 384 Td (satisfacción con el acceso a la información y los servicios ofrecidos. En conclusión, el) Tj ET
+BT /F1 11 Tf 54 370 Td (proyecto culmina con el diseño y la implementación del sitio web con información pertinente de) Tj ET
+BT /F1 11 Tf 54 356 Td (la institución, con vínculos adecuados, con correo electrónico preestablecido para contactos,) Tj ET
+BT /F1 11 Tf 54 342 Td (así como todo sitio puede estar sujeto a cambios y actualizaciones.) Tj ET
+BT /F1 11 Tf 54 328 Td () Tj ET
+BT /F1 11 Tf 54 314 Td (Por otro lado, \(Rizo & Caicedo, 2023\) de la Universidad Mariana implementaron este proyecto el) Tj ET
+BT /F1 11 Tf 54 300 Td (cual lleva por objetivo diseñar e implementar una plataforma web que facilite la gestión) Tj ET
+BT /F1 11 Tf 54 286 Td (integral de la actividad investigativa en la Universidad Mariana. El enfoque se centró en) Tj ET
+BT /F1 11 Tf 54 272 Td (mejorar la supervisión y control de los proyectos de investigación de los estudiantes, desde su) Tj ET
+BT /F1 11 Tf 54 258 Td (propuesta inicial hasta su culminación. Se pretendía optimizar la comunicación entre) Tj ET
+BT /F1 11 Tf 54 244 Td (estudiantes, docentes y coordinadores, garantizando un flujo de trabajo más eficiente y) Tj ET
+BT /F1 11 Tf 54 230 Td (transparente. El método utilizado para este proyecto fue el desarrollo de software basado en) Tj ET
+BT /F1 11 Tf 54 216 Td (metodologías ágiles. Se llevaron a cabo entrevistas y encuestas con los principales actores) Tj ET
+BT /F1 11 Tf 54 202 Td (involucrados, incluidos estudiantes, profesores y personal administrativo, para identificar los) Tj ET
+BT /F1 11 Tf 54 188 Td (requerimientos funcionales y no funcionales de la plataforma. Luego, se diseñó la arquitectura) Tj ET
+BT /F1 11 Tf 54 174 Td (del sistema, seleccionando tecnologías como HTML5, CSS3, JavaScript y bases de datos para) Tj ET
+BT /F1 11 Tf 54 160 Td (asegurar una interfaz intuitiva y un backend robusto \(se encarga de que toda la lógica de una) Tj ET
+BT /F1 11 Tf 54 146 Td (página funcione\). Posteriormente, se realizó la implementación iterativa del software, con) Tj ET
+BT /F1 11 Tf 54 132 Td (pruebas de usuario en cada etapa del proceso para asegurar que la plataforma cumpliera con las) Tj ET
+BT /F1 11 Tf 54 118 Td (necesidades identificadas. El desarrollo de la plataforma resultó en un sistema eficiente y) Tj ET
+BT /F1 11 Tf 54 104 Td (funcional que permite a los estudiantes gestionar sus proyectos de investigación de manera) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+12 0 obj
+<< /Length 4960 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 6) Tj ET
+BT /F1 11 Tf 54 692 Td (autónoma y organizada. Los docentes, a su vez, pueden monitorear en tiempo real el progreso de) Tj ET
+BT /F1 11 Tf 54 678 Td (los estudiantes, realizar evaluaciones periódicas y brindar retroalimentación oportuna a través) Tj ET
+BT /F1 11 Tf 54 664 Td (de la plataforma. Además, el sistema mejora la colaboración entre diferentes actores,) Tj ET
+BT /F1 11 Tf 54 650 Td (minimizando la burocracia y reduciendo el tiempo necesario para la aprobación y seguimiento de) Tj ET
+BT /F1 11 Tf 54 636 Td (los proyectos. Las pruebas con usuarios revelaron un alto nivel de satisfacción, destacando la) Tj ET
+BT /F1 11 Tf 54 622 Td (facilidad de uso y la mejora en los procesos de gestión investigativa. En conclusión, la) Tj ET
+BT /F1 11 Tf 54 608 Td (implementación de la plataforma web resultó en una mejora significativa en la gestión de la) Tj ET
+BT /F1 11 Tf 54 594 Td (actividad investigativa, reduciendo los tiempos de seguimiento y aumentando la visibilidad de) Tj ET
+BT /F1 11 Tf 54 580 Td (los avances en los proyectos. Los estudiantes y docentes reportaron una experiencia más) Tj ET
+BT /F1 11 Tf 54 566 Td (organizada y eficiente.) Tj ET
+BT /F1 11 Tf 54 552 Td () Tj ET
+BT /F1 11 Tf 54 538 Td (Finalmente, con \(Gualteros et al., 2024\) desarrollaron una herramienta eficiente de recolección) Tj ET
+BT /F1 11 Tf 54 524 Td (de datos mediante crawlers y web scraping con el fin de obtener información confiable y precisa) Tj ET
+BT /F1 11 Tf 54 510 Td (de repositorios académicos webs externos de manera efectiva. Los autores recolectaros) Tj ET
+BT /F1 11 Tf 54 496 Td (información en el proyecto de adquisición automática de datos mediante crawlers y web scraping.) Tj ET
+BT /F1 11 Tf 54 482 Td (Como resultado se obtuvo la siguiente información, se crearon rutinas eficientes para la) Tj ET
+BT /F1 11 Tf 54 468 Td (recolección de datos desde repositorios académicos externos, como Min Ciencias y GrupLAC. Estos) Tj ET
+BT /F1 11 Tf 54 454 Td (datos se almacenaron en una base de datos para su posterior análisis y procesamiento. En) Tj ET
+BT /F1 11 Tf 54 440 Td (conclusión, se puede decir que se mejoró la eficiencia de la herramienta y la herramienta fue) Tj ET
+BT /F1 11 Tf 54 426 Td (bien recibida por parte de los usuarios.) Tj ET
+BT /F1 11 Tf 54 412 Td () Tj ET
+BT /F1 11 Tf 54 398 Td (El cáncer gástrico en sus etapas tempranas suele ser asintomático, lo que complica en muchos) Tj ET
+BT /F1 11 Tf 54 384 Td (casos su detección tardía; Cuando los síntomas están presentes, pueden incluir pérdida de peso,) Tj ET
+BT /F1 11 Tf 54 370 Td (dolor abdominal persistente, saciedad temprana, náuseas, vómitos y anemia. Estos síntomas son) Tj ET
+BT /F1 11 Tf 54 356 Td (inespecíficos y pueden confundirse con otras condiciones gastrointestinales. \(Ajani et al.,) Tj ET
+BT /F1 11 Tf 54 342 Td (2022; Grundmann et al., 2009\)) Tj ET
+BT /F1 11 Tf 54 328 Td () Tj ET
+BT /F1 11 Tf 54 314 Td (El manejo clínico del cáncer gástrico incluye una combinación de cirugía, quimioterapia,) Tj ET
+BT /F1 11 Tf 54 300 Td (radioterapia y terapias dirigidas, dependiendo del estadio y las características moleculares) Tj ET
+BT /F1 11 Tf 54 286 Td (del tumor. Para los pacientes con tumores en estadio temprano \(Tis o T1a\), la resección) Tj ET
+BT /F1 11 Tf 54 272 Td (endoscópica de la mucosa \(EMR\) o la cirugía son las opciones primarias de tratamiento para) Tj ET
+BT /F1 11 Tf 54 258 Td (aquellos que son médicamente aptos. En casos de cáncer locorregional potencialmente resecable) Tj ET
+BT /F1 11 Tf 54 244 Td (\(T1b\), la cirugía sigue siendo la opción principal.\(Ajani et al., 2010\)) Tj ET
+BT /F1 11 Tf 54 230 Td () Tj ET
+BT /F1 11 Tf 54 216 Td (En pacientes con cáncer locorregional irresecable o aquellos médicamente no aptos para cirugía,) Tj ET
+BT /F1 11 Tf 54 202 Td (se recomienda la radioterapia \(45-50.4 Gy\) con radio sensibilización concurrente basada en 5-FU) Tj ET
+BT /F1 11 Tf 54 188 Td (\(categoría 1\).\(Ajani et al., 2010\) Para el cáncer metastásico o localmente avanzado, la) Tj ET
+BT /F1 11 Tf 54 174 Td (quimioterapia paliativa con regímenes basados en fluoropirimidinas y platinos, con o sin) Tj ET
+BT /F1 11 Tf 54 160 Td (epirubicina o docetaxel, es una opción estándar. \(Elimova et al., 2014; Smyth et al., 2020\)) Tj ET
+BT /F1 11 Tf 54 146 Td () Tj ET
+BT /F1 11 Tf 54 132 Td (En cuanto a las terapias dirigidas, el trastuzumab en combinación con quimioterapia es) Tj ET
+BT /F1 11 Tf 54 118 Td (recomendado para pacientes con adenocarcinoma gástrico avanzado HER2-positivo, basado en los) Tj ET
+BT /F1 11 Tf 54 104 Td (resultados del ensayo ToGA. \(Ajani et al., 2010, 2022\)Además, el ramucirumab, ya sea solo o en) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 12 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+14 0 obj
+<< /Length 4731 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 7) Tj ET
+BT /F1 11 Tf 54 692 Td (combinación con paclitaxel, y el pembrolizumab para tumores MSI-H/dMMR o con alta carga) Tj ET
+BT /F1 11 Tf 54 678 Td (mutacional \(TMB-H\) son opciones para la terapia de segunda línea o subsecuente en cáncer) Tj ET
+BT /F1 11 Tf 54 664 Td (gástrico metastásico. \(Ajani et al., 2022\)) Tj ET
+BT /F1 11 Tf 54 650 Td () Tj ET
+BT /F1 11 Tf 54 636 Td (En resumen, el manejo del cáncer gástrico es complejo y requiere un enfoque multidisciplinario) Tj ET
+BT /F1 11 Tf 54 622 Td (que incluye cirugía, quimioterapia, radioterapia y terapias dirigidas, adaptadas a las) Tj ET
+BT /F1 11 Tf 54 608 Td (características específicas del tumor y del paciente.) Tj ET
+BT /F1 11 Tf 54 594 Td () Tj ET
+BT /F1 11 Tf 54 580 Td (La educación en salud juega un papel crucial en la detección temprana del cáncer gástrico,) Tj ET
+BT /F1 11 Tf 54 566 Td (especialmente en poblaciones vulnerables con acceso limitado a información de salud pública. La) Tj ET
+BT /F1 11 Tf 54 552 Td (falta de conocimiento sobre los factores de riesgo y los síntomas de advertencia del cáncer) Tj ET
+BT /F1 11 Tf 54 538 Td (gástrico puede llevar a diagnósticos tardíos y peores resultados clínicos.) Tj ET
+BT /F1 11 Tf 54 524 Td () Tj ET
+BT /F1 11 Tf 54 510 Td (Las plataformas interactivas para la educación en salud han demostrado ser herramientas) Tj ET
+BT /F1 11 Tf 54 496 Td (valiosas para mejorar el conocimiento y la toma de decisiones de los pacientes. Estas) Tj ET
+BT /F1 11 Tf 54 482 Td (plataformas utilizan tecnologías digitales para ofrecer información de salud de manera) Tj ET
+BT /F1 11 Tf 54 468 Td (accesible y personalizada, lo que puede aumentar la equidad en el acceso a la información) Tj ET
+BT /F1 11 Tf 54 454 Td (médica. \(Lopez-Olivo & Suarez-Almazor, 2019a\)) Tj ET
+BT /F1 11 Tf 54 440 Td () Tj ET
+BT /F1 11 Tf 54 426 Td (Por ejemplo, el uso de ecosistemas digitales en oncología, como el ICOnnecta’t, ha permitido a) Tj ET
+BT /F1 11 Tf 54 412 Td (los pacientes con cáncer acceder a recursos educativos y psicosociales, reduciendo la necesidad) Tj ET
+BT /F1 11 Tf 54 398 Td (de desplazarse a los hospitales y mejorando la eficiencia del acceso a la información \(Ciria-) Tj ET
+BT /F1 11 Tf 54 384 Td (Suarez et al., 2022\). Además, las plataformas de aprendizaje electrónico, como las que se) Tj ET
+BT /F1 11 Tf 54 370 Td (utilizan en la educación médica, han mostrado ser efectivas para mejorar el razonamiento) Tj ET
+BT /F1 11 Tf 54 356 Td (clínico y la satisfacción tanto de estudiantes como de tutores \(Awada et al., 2024\).) Tj ET
+BT /F1 11 Tf 54 342 Td () Tj ET
+BT /F1 11 Tf 54 328 Td (El acceso digital a la información de salud ofrece varias ventajas significativas, como se) Tj ET
+BT /F1 11 Tf 54 314 Td (destaca en la literatura médica. En primer lugar, las plataformas digitales mejoran la) Tj ET
+BT /F1 11 Tf 54 300 Td (educación sanitaria al proporcionar acceso rápido y fácil a una amplia gama de información que) Tj ET
+BT /F1 11 Tf 54 286 Td (puede ser personalizada para poblaciones específicas. Esto es especialmente útil en la toma de) Tj ET
+BT /F1 11 Tf 54 272 Td (decisiones de salud, ya que permite a los pacientes comparar alternativas de atención médica de) Tj ET
+BT /F1 11 Tf 54 258 Td (manera más informada \(Lopez-Olivo & Suarez-Almazor, 2019b\).Además, las herramientas digitales) Tj ET
+BT /F1 11 Tf 54 244 Td (pueden aumentar el conocimiento del paciente y mejorar la alfabetización en salud, lo que se) Tj ET
+BT /F1 11 Tf 54 230 Td (traduce en una mayor satisfacción del paciente y una mejor calidad de vida. Estas plataformas) Tj ET
+BT /F1 11 Tf 54 216 Td (son bien recibidas por los pacientes debido a sus características interactivas y audiovisuales,) Tj ET
+BT /F1 11 Tf 54 202 Td (que las hacen más atractivas y efectivas. \(Oudkerk et al., 2021; Schooley et al., 2020\)) Tj ET
+BT /F1 11 Tf 54 188 Td () Tj ET
+BT /F1 11 Tf 54 174 Td (Finalmente, el uso de registros de salud digitales centrados en el paciente ha demostrado) Tj ET
+BT /F1 11 Tf 54 160 Td (mejorar la utilización de servicios de atención recomendados, el conocimiento de la enfermedad,) Tj ET
+BT /F1 11 Tf 54 146 Td (la adherencia al tratamiento y la autogestión, lo que puede llevar a mejores resultados) Tj ET
+BT /F1 11 Tf 54 132 Td (clínicos \(Brands et al., 2022\).) Tj ET
+BT /F1 11 Tf 54 118 Td () Tj ET
+BT /F1 11 Tf 54 104 Td (En resumen, el acceso digital a la información de salud no solo mejora la educación y el) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 14 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+16 0 obj
+<< /Length 4751 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 8) Tj ET
+BT /F1 11 Tf 54 692 Td (conocimiento del paciente, sino que también promueve la equidad y la participación activa en el) Tj ET
+BT /F1 11 Tf 54 678 Td (cuidado de la salud, lo que puede contribuir a reducir las disparidades en salud.) Tj ET
+BT /F1 11 Tf 54 664 Td () Tj ET
+BT /F1 11 Tf 54 650 Td (Algunos de los beneficios que ofrece esta metodología son: fácil adaptación a las necesidades) Tj ET
+BT /F1 11 Tf 54 636 Td (del proyecto permite reducir incertidumbres debido a la planeación previa de recursos y) Tj ET
+BT /F1 11 Tf 54 622 Td (actividades, mayor control de los resultados además minimiza los riesgos debido a la constante) Tj ET
+BT /F1 11 Tf 54 608 Td (interacción con los usuarios, entre otros. \(Aguirre et al., 2021\). En el marco de las) Tj ET
+BT /F1 11 Tf 54 594 Td (limitaciones impuestas por factores previos condicionantes: un presupuesto, un lapso de tiempo) Tj ET
+BT /F1 11 Tf 54 580 Td (o una serie de calidades establecidas. Así mismo, un proyecto es importante ya que permite) Tj ET
+BT /F1 11 Tf 54 566 Td (identificar un problema y garantizar un entregable que satisfaga las necesidades del) Tj ET
+BT /F1 11 Tf 54 552 Td (cliente.\(Aguirre et al., 2021\)) Tj ET
+BT /F1 11 Tf 54 538 Td () Tj ET
+BT /F1 11 Tf 54 524 Td (El diseño conceptual del portal se fundamenta en la urgencia de organizar la información de) Tj ET
+BT /F1 11 Tf 54 510 Td (forma lógica y accesible tanto para profesionales de la salud como para pacientes. El sitio web) Tj ET
+BT /F1 11 Tf 54 496 Td (deberá albergar secciones específicas que aborden de una manera amplia y detallada el cálculo) Tj ET
+BT /F1 11 Tf 54 482 Td (del CA gástrico. En términos técnicos, el sistema debe estar estructurado en una base sólida) Tj ET
+BT /F1 11 Tf 54 468 Td (que asegure la seguridad de los datos y su acceso a través de diversos dispositivos. El diseño) Tj ET
+BT /F1 11 Tf 54 454 Td (también debe ser adaptado, asegurando que los usuarios puedan acceder a él a través de) Tj ET
+BT /F1 11 Tf 54 440 Td (computadoras, tabletas o teléfonos móviles.) Tj ET
+BT /F1 11 Tf 54 426 Td () Tj ET
+BT /F1 11 Tf 54 412 Td (El sitio web será concebido no solo para brindar información acerca del cáncer gástrico, sino) Tj ET
+BT /F1 11 Tf 54 398 Td (también para simplificar el aprendizaje de los usuarios, tanto a profesionales de la salud como) Tj ET
+BT /F1 11 Tf 54 384 Td (a pacientes. Una de las metas fundamentales será brindar una experiencia de usuario que) Tj ET
+BT /F1 11 Tf 54 370 Td (garantice la simplicidad y la accesibilidad. La estructura y navegación del portal serán) Tj ET
+BT /F1 11 Tf 54 356 Td (intuitivas, lo cual posibilitará que los usuarios accedan de manera sencilla a la información) Tj ET
+BT /F1 11 Tf 54 342 Td (requerida, ya sea relacionada con el diagnóstico, la terapia, o estudios recientes sobre la) Tj ET
+BT /F1 11 Tf 54 328 Td (enfermedad.) Tj ET
+BT /F1 11 Tf 54 314 Td () Tj ET
+BT /F1 11 Tf 54 300 Td (Autoevaluación: se enfoca de forma general tomando en cuenta la participación de todos los) Tj ET
+BT /F1 11 Tf 54 286 Td (involucrados dentro de la entidad categorizado según los procesos, programas o proyectos y es) Tj ET
+BT /F1 11 Tf 54 272 Td (vista como un proceso que se debe realizar periódicamente con el fin de entregar resultados) Tj ET
+BT /F1 11 Tf 54 258 Td (sobre la gestión \(J. Castro, 2016\).) Tj ET
+BT /F1 11 Tf 54 244 Td () Tj ET
+BT /F1 11 Tf 54 230 Td (Síntomas del cáncer gástrico: se refiere a los pacientes con cáncer que menudo experimentan) Tj ET
+BT /F1 11 Tf 54 216 Td (entre 3 y 13 síntomas con un promedio de 6, concurrentes durante la trayectoria de la) Tj ET
+BT /F1 11 Tf 54 202 Td (enfermedad mientras que, en el cáncer avanzado, los pacientes reportan una media de 10 a 11) Tj ET
+BT /F1 11 Tf 54 188 Td (síntomas, Los síntomas asociados incluyen fatiga, náuseas, vómito, dolor, depresión y) Tj ET
+BT /F1 11 Tf 54 174 Td (dificultad para dormir, entre otros \(Carrillo González, 2017\).) Tj ET
+BT /F1 11 Tf 54 160 Td () Tj ET
+BT /F1 11 Tf 54 146 Td (Artículo 14: Se entiende por Consentimiento Informado el acuerdo por escrito, mediante el cual) Tj ET
+BT /F1 11 Tf 54 132 Td (el sujeto de investigación o en su caso, su representante legal, autoriza su participación en) Tj ET
+BT /F1 11 Tf 54 118 Td (la investigación, con pleno conocimiento de la naturaleza de los procedimientos, beneficios y) Tj ET
+BT /F1 11 Tf 54 104 Td (riesgos a que se someterá, con la capacidad de libre elección y sin coacción alguna.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 16 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+18 0 obj
+<< /Length 3518 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 9) Tj ET
+BT /F1 11 Tf 54 692 Td (\(RESOLUCION 8430 DE 1993, 1993, p. 3\)) Tj ET
+BT /F1 11 Tf 54 678 Td () Tj ET
+BT /F1 11 Tf 54 664 Td (El enfoque de esta investigación es de carácter cuantitativo, basado en la corriente del) Tj ET
+BT /F1 11 Tf 54 650 Td (positivismo, la cual sostiene que los fenómenos estudiados por la ciencia son medibles. Esto) Tj ET
+BT /F1 11 Tf 54 636 Td (implica que se buscan resultados a partir de datos cuantificables, permitiendo explicar o) Tj ET
+BT /F1 11 Tf 54 622 Td (describir los hallazgos sobre los fenómenos analizados. En este sentido, Coello et al. \(2012\)) Tj ET
+BT /F1 11 Tf 54 608 Td (mencionan que el positivismo busca "explicar y predecir hechos a partir de relaciones causa-) Tj ET
+BT /F1 11 Tf 54 594 Td (efecto, describiendo el conocimiento. El investigador mantiene una postura neutral, donde) Tj ET
+BT /F1 11 Tf 54 580 Td (prevalece la objetividad".) Tj ET
+BT /F1 11 Tf 54 566 Td () Tj ET
+BT /F1 11 Tf 54 552 Td (En este sentido, para el análisis de los datos recolectados en este proyecto se utilizará un) Tj ET
+BT /F1 11 Tf 54 538 Td (método estructurado de recopilación y análisis de información. Herramientas estadísticas serán) Tj ET
+BT /F1 11 Tf 54 524 Td (aplicadas para obtener resultados cuantitativos que permitan evaluar el impacto del portal web) Tj ET
+BT /F1 11 Tf 54 510 Td (en la gestión de información sobre el cáncer gástrico.) Tj ET
+BT /F1 11 Tf 54 496 Td () Tj ET
+BT /F1 11 Tf 54 482 Td (En este proyecto, que es de carácter descriptivo, se utilizará la encuesta como instrumento de) Tj ET
+BT /F1 11 Tf 54 468 Td (recolección de datos, ya que permite obtener información clave de los usuarios para identificar) Tj ET
+BT /F1 11 Tf 54 454 Td (y evaluar su nivel de conocimiento sobre el cáncer gástrico. Con esta herramienta, se podrá) Tj ET
+BT /F1 11 Tf 54 440 Td (cuantificar los resultados obtenidos y proceder a seleccionar la población y el número de) Tj ET
+BT /F1 11 Tf 54 426 Td (personas a evaluar, lo que será fundamental para el análisis de la efectividad del portal web) Tj ET
+BT /F1 11 Tf 54 412 Td (en la gestión de la información.) Tj ET
+BT /F1 11 Tf 54 398 Td () Tj ET
+BT /F1 11 Tf 54 384 Td (q = Probabilidad de fracaso \(0.5\)) Tj ET
+BT /F1 11 Tf 54 370 Td () Tj ET
+BT /F1 11 Tf 54 356 Td (e ² = Error admitido por el investigador, en este caso se tomó un nivel de confianza del) Tj ET
+BT /F1 11 Tf 54 342 Td () Tj ET
+BT /F1 11 Tf 54 328 Td (2. Presentación de resultados) Tj ET
+BT /F1 11 Tf 54 314 Td () Tj ET
+BT /F1 11 Tf 54 300 Td (Los resultados obtenidos evidenciaron que los temas más relevantes a incluir en el portal web) Tj ET
+BT /F1 11 Tf 54 286 Td (son:) Tj ET
+BT /F1 11 Tf 54 272 Td () Tj ET
+BT /F1 11 Tf 54 258 Td (Exámenes de rutina para pacientes con antecedentes de Ca Gástrico.) Tj ET
+BT /F1 11 Tf 54 244 Td () Tj ET
+BT /F1 11 Tf 54 230 Td () Tj ET
+BT /F1 12 Tf 54 216 Td (NUTRICIÓN Y CUIDADOS PARA PACIENTES ONCOLÓGICOS) Tj ET
+BT /F1 11 Tf 54 198 Td () Tj ET
+BT /F1 11 Tf 54 184 Td () Tj ET
+BT /F1 12 Tf 54 170 Td (VIDEOS EDUCATIVOS, CASOS CLÍNICOS) Tj ET
+BT /F1 11 Tf 54 152 Td () Tj ET
+BT /F1 11 Tf 54 138 Td () Tj ET
+BT /F1 12 Tf 54 124 Td (INFOGRAFÍAS, VIDEOS EDUCATIVOS, CASOS CLÍNICOS) Tj ET
+BT /F1 11 Tf 54 106 Td () Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 18 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+20 0 obj
+<< /Length 1753 >>
+stream
+0 0.227 0.439 rg
+0 728 612 64 re f
+1 1 1 rg
+BT /F1 16 Tf 54 748 Td (Universidad Mariana) Tj ET
+BT /F1 11 Tf 54 730 Td (Casos Clínicos — Compilado desde documento de investigación) Tj ET
+0 0 0 rg
+0.6 w 54 70 m 558 70 l S
+BT /F1 9 Tf 54 54 Td (© Universidad Mariana — 2025-09-20 — Página 10) Tj ET
+BT /F1 11 Tf 54 692 Td () Tj ET
+BT /F1 12 Tf 54 678 Td (ARTÍCULOS CIENTÍFICOS, VIDEOS EDUCATIVOS, CASOS CLÍNICOS) Tj ET
+BT /F1 11 Tf 54 660 Td () Tj ET
+BT /F1 11 Tf 54 646 Td (Alvarez, T. \(2001\). Años estelares en la historia de la cultura de pasto 1904-1911.) Tj ET
+BT /F1 11 Tf 54 632 Td () Tj ET
+BT /F1 11 Tf 54 618 Td (Codina, L. \(2017\). Componentes estructurales y semánticos en el diseño de la navegación Web?:) Tj ET
+BT /F1 11 Tf 54 604 Td (taxonomías, SEO y software implicado en el caso de una instalación con WordPress.) Tj ET
+BT /F1 11 Tf 54 590 Td (http://repositori.upf.edu/handle/10230/27879) Tj ET
+BT /F1 11 Tf 54 576 Td () Tj ET
+BT /F1 11 Tf 54 562 Td (Silva, Á., González, D., Bermeo, , Helga, & Díaz, C. \(2010\). Accesibilidad Web: Un criterio) Tj ET
+BT /F1 11 Tf 54 548 Td (clave para la integración de internet en la estrategia de negocio en empresas de servicios.) Tj ET
+BT /F1 11 Tf 54 534 Td (Análisis del caso del sector hotelero en el Tolima, Colombia.) Tj ET
+BT /F1 11 Tf 54 520 Td () Tj ET
+BT /F1 11 Tf 54 506 Td (Trujillo Benavides, O. E., Navarro García, A. M., & GuerreroHernández, M. M. \(2007\). Uso) Tj ET
+BT /F1 11 Tf 54 492 Td (apropiado de la esofagogastroduodenoscopia diagnóstica y su relación con hallazgos positivos.) Tj ET
+BT /F1 11 Tf 54 478 Td () Tj ET
+BT /F1 11 Tf 54 464 Td (7. ¿Le gustaría que el portal incluya estudios de casos relacionados con el cáncer gástrico?) Tj ET
+BT /F1 11 Tf 54 450 Td () Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 22 0 R /MediaBox [0 0 612 792] /Contents 20 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+22 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R] /Count 10 >>
+endobj
+23 0 obj
+<< /Type /Catalog /Pages 22 0 R >>
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000005178 00000 n 
+0000005305 00000 n 
+0000010329 00000 n 
+0000010456 00000 n 
+0000015786 00000 n 
+0000015913 00000 n 
+0000021169 00000 n 
+0000021296 00000 n 
+0000026712 00000 n 
+0000026841 00000 n 
+0000031853 00000 n 
+0000031982 00000 n 
+0000036765 00000 n 
+0000036894 00000 n 
+0000041697 00000 n 
+0000041826 00000 n 
+0000045396 00000 n 
+0000045525 00000 n 
+0000047330 00000 n 
+0000047459 00000 n 
+0000047578 00000 n 
+trailer
+<< /Size 24 /Root 23 0 R >>
+startxref
+47629
+%%EOF
